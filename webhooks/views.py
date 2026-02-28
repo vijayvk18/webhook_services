@@ -134,7 +134,16 @@ class WebhookEventRetryView(APIView):
         - If failed → process again
         - Retry must be able to succeed if payload.force_success = true
         """
-        webhook_event = get_object_or_404(WebhookEvent, event_id=event_id)
+        try:
+            webhook_event = WebhookEvent.objects.get(event_id=event_id)
+        except WebhookEvent.DoesNotExist:
+            return Response(
+                {
+                    "detail": f"Webhook event with id '{event_id}' was not found.",
+                    "event_id": event_id,
+                },
+                status=status.HTTP_404_NOT_FOUND,
+            )
 
         # If already processed, return message
         if webhook_event.status == "processed":

@@ -75,7 +75,7 @@ The API will be available at `http://127.0.0.1:8000/api/`.
 ```bash
 curl -X POST http://127.0.0.1:8000/api/webhooks/ \
   -H 'Content-Type: application/json' \
-  -d '{"event_id": "evt_123", "event_type": "order.created", "payload": {"order_id": 1}}'
+  -d '{"event_id": "4d518626-aeb5-47cf-bffc-1744824cd64f", "event_type": "order.created", "payload": {"order_id": 1}}'
 ```
 
 ### List Events
