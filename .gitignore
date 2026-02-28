@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Django
+*.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+*.db
+*.db-journal
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Env
+.env
+
+# Migrations
+webhooks/migrations/__pycache__/
+webhooks/__pycache__/
+webhook_project/__pycache__/
+
+# Others
+*.swp
+*.bak
+*.tmp
+
+# Test
+.coverage
+htmlcov/
+
+# Ignore local settings
+local_settings.py
+*.pytest_cache/
