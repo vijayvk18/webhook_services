@@ -22,7 +22,8 @@ __pycache__/
 
 # Env
 .env
-
+venv/
+*.venv
 # Migrations
 webhooks/migrations/__pycache__/
 webhooks/__pycache__/
