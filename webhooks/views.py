@@ -166,7 +166,7 @@ class WebhookEventRetryView(APIView):
             serializer = WebhookEventSerializer(webhook_event)
             return Response(
                 {
-                    "message": "Event retried",
+                    "message": "Event retried successfully",
                     "data": serializer.data,
                 },
                 status=status.HTTP_200_OK,
